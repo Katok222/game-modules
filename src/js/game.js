@@ -1,5 +1,4 @@
-// src/js/game.js
-import Character from './domain.js';
+import Character from './domain';
 
 export default class Game {
   start() {
@@ -7,16 +6,8 @@ export default class Game {
   }
 }
 
-export class GameSavingData {
-  constructor() {
-    this.data = {};
-  }
-}
+export class GameSavingData {}
 
-export function readGameSaving() {
-  console.log('reading game saving');
-}
+export function readGameSaving() {}
 
-export function writeGameSaving() {
-  console.log('writing game saving');
-}
+export function writeGameSaving() {}

@@ -1,6 +1,1 @@
-// src/js/domain.js
-export default class Character {
-  constructor(name) {
-    this.name = name;
-  }
-}
+export default class Character {}
